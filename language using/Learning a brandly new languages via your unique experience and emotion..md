@@ -1,0 +1,3 @@
+Well ,honestly, I just want to make a foreign girl friends when I just started learning a new word. So , with that mind, I find myself can memory those simple love words profoundly.
+Though the words I've said is not always correct to the standard of those so called orothodox English-speakers. But I really enjoy the sense of achievement after carrying my thinkings to someone who doesn't speak the same mother language as me.
+I think human beings should always put themselves into others shoes.
