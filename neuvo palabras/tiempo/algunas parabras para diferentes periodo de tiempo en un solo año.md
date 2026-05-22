@@ -8,12 +8,12 @@ Aquí tienes una lista completa de palabras en español para describir los difer
 
 Las estaciones son las divisiones más grandes dentro de un año:
 
-|Español|Inglés|
-|---|---|
-|**primavera**|spring|
-|**verano**|summer|
-|**otoño**|autumn / fall|
-|**invierno**|winter|
+| Español       | Inglés        |
+| ------------- | ------------- |
+| **primavera** | spring        |
+| **verano**    | summer        |
+| **otoño**     | autumn / fall |
+| **invierno**  | winter        |
 
 En los países de clima templado del hemisferio norte, generalmente se considera que la primavera abarca de marzo a mayo, el verano de junio a agosto, el otoño de septiembre a noviembre y el invierno de diciembre a febrero.
 
@@ -21,20 +21,20 @@ En los países de clima templado del hemisferio norte, generalmente se considera
 
 ## 2. Los Meses del Año (Months of the Year)
 
-|Español|Inglés|
-|---|---|
-|enero|January|
-|febrero|February|
-|marzo|March|
-|abril|April|
-|mayo|May|
-|junio|June|
-|julio|July|
-|agosto|August|
-|septiembre|September|
-|octubre|October|
-|noviembre|November|
-|diciembre|December|
+| Español    | Inglés    |
+| ---------- | --------- |
+| enero      | January   |
+| febrero    | February  |
+| marzo      | March     |
+| abril      | April     |
+| mayo       | May       |
+| junio      | June      |
+| julio      | July      |
+| agosto     | August    |
+| septiembre | September |
+| octubre    | October   |
+| noviembre  | November  |
+| diciembre  | December  |
 
 ---
 
@@ -42,12 +42,12 @@ En los países de clima templado del hemisferio norte, generalmente se considera
 
 Estas palabras describen bloques de tiempo específicos dentro del año:
 
-|Español|Inglés|Duración|
-|---|---|---|
-|**bimestre**|two-month period|2 meses|
-|**trimestre**|quarter / trimester|3 meses|
-|**cuatrimestre**|four-month period|4 meses|
-|**semestre**|semester / half-year|6 meses|
+| Español          | Inglés               | Duración |
+| ---------------- | -------------------- | -------- |
+| **bimestre**     | two-month period     | 2 meses  |
+| **trimestre**    | quarter / trimester  | 3 meses  |
+| **cuatrimestre** | four-month period    | 4 meses  |
+| **semestre**     | semester / half-year | 6 meses  |
 
 Un año se divide comúnmente en cuatro trimestres (cuartos o **cuartiles**):
 
@@ -60,12 +60,12 @@ Un año se divide comúnmente en cuatro trimestres (cuartos o **cuartiles**):
 
 ## 4. Períodos Más Pequeños Dentro del Año
 
-|Español|Inglés|Duración|
-|---|---|---|
-|**día**|day|24 horas|
-|**semana**|week|7 días|
-|**quincena**|fortnight / two weeks|15 días|
-|**mes**|month|30-31 días|
+| Español      | Inglés                | Duración   |
+| ------------ | --------------------- | ---------- |
+| **día**      | day                   | 24 horas   |
+| **semana**   | week                  | 7 días     |
+| **quincena** | fortnight / two weeks | 15 días    |
+| **mes**      | month                 | 30-31 días |
 
 ---
 
